@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sbm-dec-2022",
+    "pollsterName": "SBM Intelligence (Dec 2022)",
+    "organizationType": "Research & Advisory",
+    "publishDate": "2022-12-20",
+    "fieldDates": "Dec 2022",
+    "sampleSize": 7000,
+    "methodology": "Mixed mode (F2F + Phone)",
+    "marginOfError": 1.2,
+    "sourceUrl": "https://www.premiumtimesng.com/news/587189-nigerias-2023-presidential-election-inside-the-opinion-polls-that-got-it-wrong.html",
+    "undecidedPercentage": 0,
+    "note": "SBM Intelligence's December 2022 nationwide survey accurately projected Bola Tinubu (APC) in first place (36%) ahead of Atiku Abubakar (33%) and Peter Obi (22%).",
+    "nationalPredictions": {
+      "APC": 36,
+      "PDP": 33,
+      "LP": 22,
+      "NNPP": 3,
+      "OTHERS": 6
+    },
+    "regionalOrStatePredictions": null
+  },
+  {
+    "id": "nextier-spd-2023",
+    "pollsterName": "Nextier SPD",
+    "organizationType": "Research & Advisory",
+    "publishDate": "2023-01-27",
+    "fieldDates": "Jan 2023",
+    "sampleSize": 3000,
+    "methodology": "Face-to-face",
+    "marginOfError": 1.8,
+    "sourceUrl": "https://nairametrics.com/2023/02/05/a-new-nationwide-poll-puts-peter-obi-ahead-of-atiku-tinubu-and-runoff-likely-in-2023-presidential-election/",
+    "undecidedPercentage": 5,
+    "note": "Nationwide face-to-face household survey showing Peter Obi (37%) ahead of Atiku Abubakar (27%) and Bola Tinubu (24%).",
+    "nationalPredictions": {
+      "APC": 24,
+      "PDP": 27,
+      "LP": 37,
+      "NNPP": 6,
+      "OTHERS": 1
+    },
+    "regionalOrStatePredictions": null
+  },
+  {
+    "id": "stears-2023",
+    "pollsterName": "Stears",
+    "organizationType": "Research & Advisory",
+    "publishDate": "2023-02-07",
+    "fieldDates": "Jan 2023",
+    "sampleSize": 6220,
+    "methodology": "Phone (CATI) + turnout model",
+    "marginOfError": 1.3,
+    "sourceUrl": "https://nairametrics.com/2023/02/07/stears-poll-shows-peter-obi-is-the-most-universally-accepted-presidential-candidate/",
+    "undecidedPercentage": 37.5,
+    "note": "Raw declared preferences favored Peter Obi (27.4%) with 37.5% undecided; Stears' accompanying turnout model notably warned that Bola Tinubu would win under low turnout.",
+    "nationalPredictions": {
+      "APC": 15.5,
+      "PDP": 12.3,
+      "LP": 27.4,
+      "NNPP": 2.0,
+      "OTHERS": 5.3
+    },
+    "regionalOrStatePredictions": null
+  },
+  {
+    "id": "noi-anap-feb-2023",
+    "pollsterName": "NOI Polls / ANAP Foundation",
+    "organizationType": "Civic / Foundation",
+    "publishDate": "2023-02-15",
+    "fieldDates": "Feb 2023",
+    "sampleSize": 2000,
+    "methodology": "Phone (CATI)",
+    "marginOfError": 2.2,
+    "sourceUrl": "https://www.anapfoundation.com/press-releases/2023-elections-peter-obi-maintains-lead-amongst-presidential-poll-respondents",
+    "undecidedPercentage": 53,
+    "note": "Third and final ANAP/NOIPolls pre-election survey. 23% were undecided and 30% refused to state a preference (53% combined).",
+    "nationalPredictions": {
+      "APC": 13,
+      "PDP": 10,
+      "LP": 21,
+      "NNPP": 3,
+      "OTHERS": 0
+    },
+    "regionalOrStatePredictions": null
+  },
+  {
+    "id": "sbm-eie-feb-2023",
+    "pollsterName": "SBM Intelligence / EiE Nigeria (Final)",
+    "organizationType": "Research & Advisory",
+    "publishDate": "2023-02-10",
+    "fieldDates": "Jan 16 – Feb 3, 2023",
+    "sampleSize": 11534,
+    "methodology": "Mixed mode (F2F + Phone)",
+    "marginOfError": 1.0,
+    "sourceUrl": "https://www.sbmintel.com/wp-content/uploads/2023/02/202302_EiE-SBM-Election-2023-Survey-Abridged-Report.pdf",
+    "undecidedPercentage": 21,
+    "note": "Large-sample final pre-election poll conducted with Enough is Enough (EiE) Nigeria, highlighting a close race and potential runoff.",
+    "nationalPredictions": {
+      "APC": 18,
+      "PDP": 24,
+      "LP": 36,
+      "NNPP": 1,
+      "OTHERS": 0
+    },
+    "regionalOrStatePredictions": null
+  },
+  {
+    "id": "bloomberg-premise-2023",
+    "pollsterName": "Bloomberg / Premise Data",
+    "organizationType": "Media / Tech",
+    "publishDate": "2023-02-11",
+    "fieldDates": "Jan 26 – Feb 4, 2023",
+    "sampleSize": 2384,
+    "methodology": "Smartphone app",
+    "marginOfError": 2.0,
+    "sourceUrl": "https://www.thisdaylive.com/2023/02/11/peter-obi-remains-top-pick-for-president-bloomberg-news-projects-in-its-latest-poll/",
+    "undecidedPercentage": 0,
+    "note": "Smartphone-app survey among decided respondents; heavily skewed toward urban, digitally connected youth demographics.",
+    "nationalPredictions": {
+      "APC": 18,
+      "PDP": 10,
+      "LP": 66,
+      "NNPP": 6,
+      "OTHERS": 0
+    },
+    "regionalOrStatePredictions": null
+  }
+]

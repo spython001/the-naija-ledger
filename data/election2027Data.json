@@ -1,0 +1,135 @@
+{
+  "electionYear": 2027,
+  "electionDate": "2027-01-16",
+  "voterStats": {
+    "totalRegisteredVoters": 100679324,
+    "totalVotesCast": null,
+    "uncastMargin": null,
+    "validVotes": null,
+    "lastUpdated": "2026-12-16",
+    "source": "INEC Final Verified National Register of Voters (Dec 2026)"
+  },
+  "tickets": [
+    {
+      "id": "APC",
+      "partyCode": "APC",
+      "partyName": "All Progressives Congress",
+      "presidentialCandidate": "Bola Ahmed Tinubu",
+      "runningMate": "Kashim Shettima",
+      "shortLabel": "Tinubu / Shettima",
+      "color": "#1f5fbf",
+      "tint": "#e7eefa",
+      "baseline2023CombinedKeys": ["APC"]
+    },
+    {
+      "id": "NDC",
+      "partyCode": "NDC",
+      "partyName": "Nigeria Democratic Congress (Obi / Kwankwaso)",
+      "presidentialCandidate": "Peter Obi",
+      "runningMate": "Rabiu Musa Kwankwaso",
+      "shortLabel": "Obi / Kwankwaso",
+      "color": "#17944a",
+      "tint": "#e4f4ea",
+      "baseline2023CombinedKeys": ["LP", "NNPP"]
+    },
+    {
+      "id": "ADC",
+      "partyCode": "ADC",
+      "partyName": "African Democratic Congress",
+      "presidentialCandidate": "Atiku Abubakar",
+      "runningMate": "Rotimi Amaechi",
+      "shortLabel": "Atiku / Amaechi",
+      "color": "#7a3fb8",
+      "tint": "#f1e9f9",
+      "baseline2023CombinedKeys": ["PDP"]
+    },
+    {
+      "id": "PDP",
+      "partyCode": "PDP",
+      "partyName": "Peoples Democratic Party",
+      "presidentialCandidate": "PDP Nominee (TBD)",
+      "shortLabel": "PDP",
+      "color": "#cf2e2e",
+      "tint": "#fbe9e8",
+      "baseline2023CombinedKeys": []
+    },
+    {
+      "id": "OTHERS",
+      "partyCode": "OTH",
+      "partyName": "Other Parties",
+      "presidentialCandidate": "Other Candidates",
+      "shortLabel": "Others",
+      "color": "#8a8173",
+      "tint": "#f2efe9",
+      "baseline2023CombinedKeys": ["OTHERS"]
+    }
+  ],
+  "polls": [
+    {
+      "id": "sbm-vst-wave3-2026",
+      "pollsterName": "SBM Intelligence (Wave 3 VST)",
+      "organizationType": "Research & Advisory",
+      "publishDate": "2026-12-09",
+      "dateAdded": "2026-12-17",
+      "fieldDates": "Nov 21–29, 2026",
+      "sampleSize": 1135,
+      "methodology": "Mixed mode (14 states, unweighted)",
+      "marginOfError": 2.9,
+      "sourceUrl": "https://www.sbmintel.com/2026/12/the-sbm-voter-sentiment-tracker-turnout-mood-and-the-shape-of-the-2027-ballot/",
+      "status": "Verified",
+      "undecidedPercentage": 6.1,
+      "headline": "Unweighted Wave 3 VST: Obi (NDC) 49.1%, Atiku (ADC) 21.8%, Tinubu (APC) 17.3% across 14 states.",
+      "predictions": {
+        "APC": 17.3,
+        "NDC": 49.1,
+        "ADC": 21.8,
+        "PDP": 0,
+        "OTHERS": 5.7
+      }
+    },
+    {
+      "id": "sbm-vst-wave2-2026",
+      "pollsterName": "SBM Intelligence (Wave 2 VST — A Narrower Race)",
+      "organizationType": "Research & Advisory",
+      "publishDate": "2026-09-15",
+      "dateAdded": "2026-12-17",
+      "fieldDates": "Closed Sep 8, 2026",
+      "sampleSize": 1103,
+      "methodology": "Mixed mode (12 states + FCT, unweighted)",
+      "marginOfError": 3.0,
+      "sourceUrl": "https://www.sbmintel.com/wp-content/uploads/2026/09/202609_VST-Wave-2.pdf",
+      "status": "Verified",
+      "undecidedPercentage": 32.3,
+      "headline": "Unweighted Wave 2 VST ('A Narrower Race'): NDC leads 42.2% to APC's 25.5% (32.3% other parties/undecided).",
+      "predictions": {
+        "APC": 25.5,
+        "NDC": 42.2,
+        "ADC": 0,
+        "PDP": 0,
+        "OTHERS": 0
+      }
+    },
+    {
+      "id": "sbm-vst-wave1-2026",
+      "pollsterName": "SBM Intelligence (Wave 1 VST — How Nigeria May Vote)",
+      "organizationType": "Research & Advisory",
+      "publishDate": "2026-06-15",
+      "dateAdded": "2026-12-17",
+      "fieldDates": "Late May 2026",
+      "sampleSize": 829,
+      "methodology": "Face-to-face (8 states, unweighted)",
+      "marginOfError": 3.4,
+      "sourceUrl": "https://www.sbmintel.com/wp-content/uploads/2026/06/202606_VST-W1.pdf",
+      "status": "Verified",
+      "undecidedPercentage": 11.0,
+      "headline": "Unweighted Wave 1 VST ('How Nigeria May Vote'): NDC 57.4%, APC 11.3%, ADC 10.3% (11.0% undecided).",
+      "predictions": {
+        "APC": 11.3,
+        "NDC": 57.4,
+        "ADC": 10.3,
+        "PDP": 0,
+        "OTHERS": 10.0
+      }
+    }
+  ]
+}

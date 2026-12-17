@@ -1,0 +1,27 @@
+{
+  "name": "election-poll-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nigerian Presidential Election Polling Aggregator & Accuracy Tracker (2023 & 2027)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "fetch-polls": "node --experimental-strip-types scripts/check-2027-updates.ts"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "recharts": "^3.2.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.6.0"
+  }
+}

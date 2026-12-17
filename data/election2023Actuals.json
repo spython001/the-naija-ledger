@@ -1,0 +1,1460 @@
+{
+  "electionYear": 2023,
+  "electionDate": "2023-02-25",
+  "source": "INEC certified presidential result, 1 Mar 2023",
+  "candidates": {
+    "APC": {
+      "key": "APC",
+      "candidateName": "Bola Ahmed Tinubu",
+      "runningMate": "Kashim Shettima",
+      "shortName": "Tinubu",
+      "partyCode": "APC",
+      "partyName": "All Progressives Congress",
+      "color": "#1f5fbf",
+      "tint": "#e7eefa"
+    },
+    "PDP": {
+      "key": "PDP",
+      "candidateName": "Atiku Abubakar",
+      "runningMate": "Ifeanyi Okowa",
+      "shortName": "Atiku",
+      "partyCode": "PDP",
+      "partyName": "Peoples Democratic Party",
+      "color": "#cf2e2e",
+      "tint": "#fbe9e8"
+    },
+    "LP": {
+      "key": "LP",
+      "candidateName": "Peter Obi",
+      "runningMate": "Yusuf Datti Baba-Ahmed",
+      "shortName": "Obi",
+      "partyCode": "LP",
+      "partyName": "Labour Party",
+      "color": "#17944a",
+      "tint": "#e4f4ea"
+    },
+    "NNPP": {
+      "key": "NNPP",
+      "candidateName": "Rabiu Musa Kwankwaso",
+      "runningMate": "Isaac Idahosa",
+      "shortName": "Kwankwaso",
+      "partyCode": "NNPP",
+      "partyName": "New Nigeria Peoples Party",
+      "color": "#de8600",
+      "tint": "#fdf1dc"
+    },
+    "OTHERS": {
+      "key": "OTHERS",
+      "candidateName": "Other Candidates",
+      "shortName": "Others",
+      "partyCode": "OTH",
+      "partyName": "Other Parties",
+      "color": "#8a8173",
+      "tint": "#f2efe9"
+    }
+  },
+  "national": {
+    "totalRegisteredVoters": 93469008,
+    "totalVotesCast": 24965218,
+    "validVotes": 24025940,
+    "rejectedVotes": 939278,
+    "uncastMargin": 68503790,
+    "turnoutPercentage": 26.71,
+    "results": {
+      "APC": {
+        "votes": 8794726,
+        "percentage": 36.61
+      },
+      "PDP": {
+        "votes": 6984520,
+        "percentage": 29.07
+      },
+      "LP": {
+        "votes": 6101533,
+        "percentage": 25.4
+      },
+      "NNPP": {
+        "votes": 1496687,
+        "percentage": 6.23
+      },
+      "OTHERS": {
+        "votes": 648474,
+        "percentage": 2.7
+      }
+    }
+  },
+  "zones": {
+    "North West": {
+      "zone": "North West",
+      "totalRegisteredVoters": 22255562,
+      "totalVotesCast": 6931196,
+      "validVotes": 6698824,
+      "rejectedVotes": 232372,
+      "uncastMargin": 15324366,
+      "turnoutPercentage": 31.14,
+      "results": {
+        "APC": {
+          "votes": 2652235,
+          "percentage": 39.59
+        },
+        "PDP": {
+          "votes": 2329540,
+          "percentage": 34.78
+        },
+        "LP": {
+          "votes": 350182,
+          "percentage": 5.23
+        },
+        "NNPP": {
+          "votes": 1268240,
+          "percentage": 18.93
+        },
+        "OTHERS": {
+          "votes": 98627,
+          "percentage": 1.47
+        }
+      }
+    },
+    "North East": {
+      "zone": "North East",
+      "totalRegisteredVoters": 12542429,
+      "totalVotesCast": 3613164,
+      "validVotes": 3440202,
+      "rejectedVotes": 172962,
+      "uncastMargin": 8929265,
+      "turnoutPercentage": 28.81,
+      "results": {
+        "APC": {
+          "votes": 1185458,
+          "percentage": 34.46
+        },
+        "PDP": {
+          "votes": 1741846,
+          "percentage": 50.63
+        },
+        "LP": {
+          "votes": 315107,
+          "percentage": 9.16
+        },
+        "NNPP": {
+          "votes": 126343,
+          "percentage": 3.67
+        },
+        "OTHERS": {
+          "votes": 71448,
+          "percentage": 2.08
+        }
+      }
+    },
+    "North Central": {
+      "zone": "North Central",
+      "totalRegisteredVoters": 15363731,
+      "totalVotesCast": 4736517,
+      "validVotes": 4566327,
+      "rejectedVotes": 170190,
+      "uncastMargin": 10627214,
+      "turnoutPercentage": 30.83,
+      "results": {
+        "APC": {
+          "votes": 1760993,
+          "percentage": 38.56
+        },
+        "PDP": {
+          "votes": 1162087,
+          "percentage": 25.45
+        },
+        "LP": {
+          "votes": 1415557,
+          "percentage": 31
+        },
+        "NNPP": {
+          "votes": 60046,
+          "percentage": 1.31
+        },
+        "OTHERS": {
+          "votes": 167644,
+          "percentage": 3.67
+        }
+      }
+    },
+    "South West": {
+      "zone": "South West",
+      "totalRegisteredVoters": 18020683,
+      "totalVotesCast": 4448955,
+      "validVotes": 4261927,
+      "rejectedVotes": 187028,
+      "uncastMargin": 13571728,
+      "turnoutPercentage": 24.69,
+      "results": {
+        "APC": {
+          "votes": 2279407,
+          "percentage": 53.48
+        },
+        "PDP": {
+          "votes": 941941,
+          "percentage": 22.1
+        },
+        "LP": {
+          "votes": 849423,
+          "percentage": 19.93
+        },
+        "NNPP": {
+          "votes": 16644,
+          "percentage": 0.39
+        },
+        "OTHERS": {
+          "votes": 174512,
+          "percentage": 4.09
+        }
+      }
+    },
+    "South East": {
+      "zone": "South East",
+      "totalRegisteredVoters": 10907606,
+      "totalVotesCast": 2291190,
+      "validVotes": 2233118,
+      "rejectedVotes": 58072,
+      "uncastMargin": 8616416,
+      "turnoutPercentage": 21.01,
+      "results": {
+        "APC": {
+          "votes": 127605,
+          "percentage": 5.71
+        },
+        "PDP": {
+          "votes": 91198,
+          "percentage": 4.08
+        },
+        "LP": {
+          "votes": 1960589,
+          "percentage": 87.8
+        },
+        "NNPP": {
+          "votes": 8227,
+          "percentage": 0.37
+        },
+        "OTHERS": {
+          "votes": 45499,
+          "percentage": 2.04
+        }
+      }
+    },
+    "South South": {
+      "zone": "South South",
+      "totalRegisteredVoters": 14440714,
+      "totalVotesCast": 3013605,
+      "validVotes": 2857631,
+      "rejectedVotes": 155974,
+      "uncastMargin": 11427109,
+      "turnoutPercentage": 20.87,
+      "results": {
+        "APC": {
+          "votes": 799957,
+          "percentage": 27.99
+        },
+        "PDP": {
+          "votes": 717908,
+          "percentage": 25.12
+        },
+        "LP": {
+          "votes": 1210675,
+          "percentage": 42.37
+        },
+        "NNPP": {
+          "votes": 17167,
+          "percentage": 0.6
+        },
+        "OTHERS": {
+          "votes": 111924,
+          "percentage": 3.92
+        }
+      }
+    }
+  },
+  "states": [
+    {
+      "state": "Jigawa",
+      "zone": "North West",
+      "totalRegisteredVoters": 2351298,
+      "totalVotesCast": 954805,
+      "validVotes": 920629,
+      "rejectedVotes": 34176,
+      "uncastMargin": 1396493,
+      "turnoutPercentage": 40.61,
+      "results": {
+        "APC": {
+          "votes": 421390,
+          "percentage": 45.77
+        },
+        "PDP": {
+          "votes": 386587,
+          "percentage": 41.99
+        },
+        "LP": {
+          "votes": 1889,
+          "percentage": 0.21
+        },
+        "NNPP": {
+          "votes": 98234,
+          "percentage": 10.67
+        },
+        "OTHERS": {
+          "votes": 12529,
+          "percentage": 1.36
+        }
+      }
+    },
+    {
+      "state": "Kaduna",
+      "zone": "North West",
+      "totalRegisteredVoters": 4335208,
+      "totalVotesCast": 1401442,
+      "validVotes": 1360153,
+      "rejectedVotes": 41289,
+      "uncastMargin": 2933766,
+      "turnoutPercentage": 32.33,
+      "results": {
+        "APC": {
+          "votes": 399293,
+          "percentage": 29.36
+        },
+        "PDP": {
+          "votes": 554360,
+          "percentage": 40.76
+        },
+        "LP": {
+          "votes": 294494,
+          "percentage": 21.65
+        },
+        "NNPP": {
+          "votes": 92969,
+          "percentage": 6.84
+        },
+        "OTHERS": {
+          "votes": 19037,
+          "percentage": 1.4
+        }
+      }
+    },
+    {
+      "state": "Kano",
+      "zone": "North West",
+      "totalRegisteredVoters": 5921370,
+      "totalVotesCast": 1746410,
+      "validVotes": 1702005,
+      "rejectedVotes": 44405,
+      "uncastMargin": 4174960,
+      "turnoutPercentage": 29.49,
+      "results": {
+        "APC": {
+          "votes": 517341,
+          "percentage": 30.4
+        },
+        "PDP": {
+          "votes": 131716,
+          "percentage": 7.74
+        },
+        "LP": {
+          "votes": 28513,
+          "percentage": 1.68
+        },
+        "NNPP": {
+          "votes": 997279,
+          "percentage": 58.59
+        },
+        "OTHERS": {
+          "votes": 27156,
+          "percentage": 1.6
+        }
+      }
+    },
+    {
+      "state": "Katsina",
+      "zone": "North West",
+      "totalRegisteredVoters": 3516719,
+      "totalVotesCast": 1097858,
+      "validVotes": 1058828,
+      "rejectedVotes": 39030,
+      "uncastMargin": 2418861,
+      "turnoutPercentage": 31.22,
+      "results": {
+        "APC": {
+          "votes": 482283,
+          "percentage": 45.55
+        },
+        "PDP": {
+          "votes": 489045,
+          "percentage": 46.19
+        },
+        "LP": {
+          "votes": 6376,
+          "percentage": 0.6
+        },
+        "NNPP": {
+          "votes": 69386,
+          "percentage": 6.55
+        },
+        "OTHERS": {
+          "votes": 11738,
+          "percentage": 1.11
+        }
+      }
+    },
+    {
+      "state": "Kebbi",
+      "zone": "North West",
+      "totalRegisteredVoters": 2032041,
+      "totalVotesCast": 591475,
+      "validVotes": 559524,
+      "rejectedVotes": 31951,
+      "uncastMargin": 1440566,
+      "turnoutPercentage": 29.11,
+      "results": {
+        "APC": {
+          "votes": 248088,
+          "percentage": 44.34
+        },
+        "PDP": {
+          "votes": 285175,
+          "percentage": 50.97
+        },
+        "LP": {
+          "votes": 10682,
+          "percentage": 1.91
+        },
+        "NNPP": {
+          "votes": 5038,
+          "percentage": 0.9
+        },
+        "OTHERS": {
+          "votes": 10541,
+          "percentage": 1.88
+        }
+      }
+    },
+    {
+      "state": "Sokoto",
+      "zone": "North West",
+      "totalRegisteredVoters": 2172056,
+      "totalVotesCast": 619775,
+      "validVotes": 594762,
+      "rejectedVotes": 25013,
+      "uncastMargin": 1552281,
+      "turnoutPercentage": 28.53,
+      "results": {
+        "APC": {
+          "votes": 285444,
+          "percentage": 47.99
+        },
+        "PDP": {
+          "votes": 288679,
+          "percentage": 48.54
+        },
+        "LP": {
+          "votes": 6568,
+          "percentage": 1.1
+        },
+        "NNPP": {
+          "votes": 1300,
+          "percentage": 0.22
+        },
+        "OTHERS": {
+          "votes": 12771,
+          "percentage": 2.15
+        }
+      }
+    },
+    {
+      "state": "Zamfara",
+      "zone": "North West",
+      "totalRegisteredVoters": 1926870,
+      "totalVotesCast": 519431,
+      "validVotes": 502923,
+      "rejectedVotes": 16508,
+      "uncastMargin": 1407439,
+      "turnoutPercentage": 26.96,
+      "results": {
+        "APC": {
+          "votes": 298396,
+          "percentage": 59.33
+        },
+        "PDP": {
+          "votes": 193978,
+          "percentage": 38.57
+        },
+        "LP": {
+          "votes": 1660,
+          "percentage": 0.33
+        },
+        "NNPP": {
+          "votes": 4034,
+          "percentage": 0.8
+        },
+        "OTHERS": {
+          "votes": 4855,
+          "percentage": 0.97
+        }
+      }
+    },
+    {
+      "state": "Adamawa",
+      "zone": "North East",
+      "totalRegisteredVoters": 2196566,
+      "totalVotesCast": 764477,
+      "validVotes": 731531,
+      "rejectedVotes": 32946,
+      "uncastMargin": 1432089,
+      "turnoutPercentage": 34.8,
+      "results": {
+        "APC": {
+          "votes": 182881,
+          "percentage": 25
+        },
+        "PDP": {
+          "votes": 417611,
+          "percentage": 57.09
+        },
+        "LP": {
+          "votes": 105648,
+          "percentage": 14.44
+        },
+        "NNPP": {
+          "votes": 8006,
+          "percentage": 1.09
+        },
+        "OTHERS": {
+          "votes": 17385,
+          "percentage": 2.38
+        }
+      }
+    },
+    {
+      "state": "Bauchi",
+      "zone": "North East",
+      "totalRegisteredVoters": 2749268,
+      "totalVotesCast": 899166,
+      "validVotes": 853516,
+      "rejectedVotes": 45650,
+      "uncastMargin": 1850102,
+      "turnoutPercentage": 32.71,
+      "results": {
+        "APC": {
+          "votes": 316694,
+          "percentage": 37.1
+        },
+        "PDP": {
+          "votes": 426607,
+          "percentage": 49.98
+        },
+        "LP": {
+          "votes": 27373,
+          "percentage": 3.21
+        },
+        "NNPP": {
+          "votes": 72103,
+          "percentage": 8.45
+        },
+        "OTHERS": {
+          "votes": 10739,
+          "percentage": 1.26
+        }
+      }
+    },
+    {
+      "state": "Borno",
+      "zone": "North East",
+      "totalRegisteredVoters": 2513281,
+      "totalVotesCast": 497925,
+      "validVotes": 465287,
+      "rejectedVotes": 32638,
+      "uncastMargin": 2015356,
+      "turnoutPercentage": 19.81,
+      "results": {
+        "APC": {
+          "votes": 252282,
+          "percentage": 54.22
+        },
+        "PDP": {
+          "votes": 190921,
+          "percentage": 41.03
+        },
+        "LP": {
+          "votes": 7205,
+          "percentage": 1.55
+        },
+        "NNPP": {
+          "votes": 4626,
+          "percentage": 0.99
+        },
+        "OTHERS": {
+          "votes": 10253,
+          "percentage": 2.2
+        }
+      }
+    },
+    {
+      "state": "Gombe",
+      "zone": "North East",
+      "totalRegisteredVoters": 1575794,
+      "totalVotesCast": 532524,
+      "validVotes": 510043,
+      "rejectedVotes": 22481,
+      "uncastMargin": 1043270,
+      "turnoutPercentage": 33.79,
+      "results": {
+        "APC": {
+          "votes": 146977,
+          "percentage": 28.82
+        },
+        "PDP": {
+          "votes": 319123,
+          "percentage": 62.57
+        },
+        "LP": {
+          "votes": 26160,
+          "percentage": 5.13
+        },
+        "NNPP": {
+          "votes": 10520,
+          "percentage": 2.06
+        },
+        "OTHERS": {
+          "votes": 7263,
+          "percentage": 1.42
+        }
+      }
+    },
+    {
+      "state": "Taraba",
+      "zone": "North East",
+      "totalRegisteredVoters": 2022374,
+      "totalVotesCast": 519393,
+      "validVotes": 499336,
+      "rejectedVotes": 20057,
+      "uncastMargin": 1502981,
+      "turnoutPercentage": 25.68,
+      "results": {
+        "APC": {
+          "votes": 135165,
+          "percentage": 27.07
+        },
+        "PDP": {
+          "votes": 189017,
+          "percentage": 37.85
+        },
+        "LP": {
+          "votes": 146315,
+          "percentage": 29.3
+        },
+        "NNPP": {
+          "votes": 12818,
+          "percentage": 2.57
+        },
+        "OTHERS": {
+          "votes": 16021,
+          "percentage": 3.21
+        }
+      }
+    },
+    {
+      "state": "Yobe",
+      "zone": "North East",
+      "totalRegisteredVoters": 1485146,
+      "totalVotesCast": 399679,
+      "validVotes": 380489,
+      "rejectedVotes": 19190,
+      "uncastMargin": 1085467,
+      "turnoutPercentage": 26.91,
+      "results": {
+        "APC": {
+          "votes": 151459,
+          "percentage": 39.81
+        },
+        "PDP": {
+          "votes": 198567,
+          "percentage": 52.19
+        },
+        "LP": {
+          "votes": 2406,
+          "percentage": 0.63
+        },
+        "NNPP": {
+          "votes": 18270,
+          "percentage": 4.8
+        },
+        "OTHERS": {
+          "votes": 9787,
+          "percentage": 2.57
+        }
+      }
+    },
+    {
+      "state": "Benue",
+      "zone": "North Central",
+      "totalRegisteredVoters": 2777727,
+      "totalVotesCast": 799492,
+      "validVotes": 769644,
+      "rejectedVotes": 29848,
+      "uncastMargin": 1978235,
+      "turnoutPercentage": 28.78,
+      "results": {
+        "APC": {
+          "votes": 310468,
+          "percentage": 40.34
+        },
+        "PDP": {
+          "votes": 130081,
+          "percentage": 16.9
+        },
+        "LP": {
+          "votes": 308372,
+          "percentage": 40.07
+        },
+        "NNPP": {
+          "votes": 4729,
+          "percentage": 0.61
+        },
+        "OTHERS": {
+          "votes": 15994,
+          "percentage": 2.08
+        }
+      }
+    },
+    {
+      "state": "Kogi",
+      "zone": "North Central",
+      "totalRegisteredVoters": 1932654,
+      "totalVotesCast": 476038,
+      "validVotes": 457402,
+      "rejectedVotes": 18636,
+      "uncastMargin": 1456616,
+      "turnoutPercentage": 24.63,
+      "results": {
+        "APC": {
+          "votes": 240751,
+          "percentage": 52.63
+        },
+        "PDP": {
+          "votes": 145104,
+          "percentage": 31.72
+        },
+        "LP": {
+          "votes": 56217,
+          "percentage": 12.29
+        },
+        "NNPP": {
+          "votes": 4238,
+          "percentage": 0.93
+        },
+        "OTHERS": {
+          "votes": 11092,
+          "percentage": 2.43
+        }
+      }
+    },
+    {
+      "state": "Kwara",
+      "zone": "North Central",
+      "totalRegisteredVoters": 1695927,
+      "totalVotesCast": 496393,
+      "validVotes": 469613,
+      "rejectedVotes": 26780,
+      "uncastMargin": 1199534,
+      "turnoutPercentage": 29.27,
+      "results": {
+        "APC": {
+          "votes": 263572,
+          "percentage": 56.13
+        },
+        "PDP": {
+          "votes": 136909,
+          "percentage": 29.15
+        },
+        "LP": {
+          "votes": 31166,
+          "percentage": 6.64
+        },
+        "NNPP": {
+          "votes": 3142,
+          "percentage": 0.67
+        },
+        "OTHERS": {
+          "votes": 34824,
+          "percentage": 7.42
+        }
+      }
+    },
+    {
+      "state": "Nasarawa",
+      "zone": "North Central",
+      "totalRegisteredVoters": 1899244,
+      "totalVotesCast": 556937,
+      "validVotes": 540566,
+      "rejectedVotes": 16371,
+      "uncastMargin": 1342307,
+      "turnoutPercentage": 29.32,
+      "results": {
+        "APC": {
+          "votes": 172922,
+          "percentage": 31.99
+        },
+        "PDP": {
+          "votes": 147093,
+          "percentage": 27.21
+        },
+        "LP": {
+          "votes": 191361,
+          "percentage": 35.4
+        },
+        "NNPP": {
+          "votes": 12715,
+          "percentage": 2.35
+        },
+        "OTHERS": {
+          "votes": 16475,
+          "percentage": 3.05
+        }
+      }
+    },
+    {
+      "state": "Niger",
+      "zone": "North Central",
+      "totalRegisteredVoters": 2698344,
+      "totalVotesCast": 813355,
+      "validVotes": 778668,
+      "rejectedVotes": 34687,
+      "uncastMargin": 1884989,
+      "turnoutPercentage": 30.14,
+      "results": {
+        "APC": {
+          "votes": 375183,
+          "percentage": 48.18
+        },
+        "PDP": {
+          "votes": 284898,
+          "percentage": 36.59
+        },
+        "LP": {
+          "votes": 80452,
+          "percentage": 10.33
+        },
+        "NNPP": {
+          "votes": 21836,
+          "percentage": 2.8
+        },
+        "OTHERS": {
+          "votes": 16299,
+          "percentage": 2.09
+        }
+      }
+    },
+    {
+      "state": "Plateau",
+      "zone": "North Central",
+      "totalRegisteredVoters": 2789528,
+      "totalVotesCast": 1115650,
+      "validVotes": 1090113,
+      "rejectedVotes": 25537,
+      "uncastMargin": 1673878,
+      "turnoutPercentage": 39.99,
+      "results": {
+        "APC": {
+          "votes": 307195,
+          "percentage": 28.18
+        },
+        "PDP": {
+          "votes": 243808,
+          "percentage": 22.37
+        },
+        "LP": {
+          "votes": 466272,
+          "percentage": 42.77
+        },
+        "NNPP": {
+          "votes": 8869,
+          "percentage": 0.81
+        },
+        "OTHERS": {
+          "votes": 63969,
+          "percentage": 5.87
+        }
+      }
+    },
+    {
+      "state": "FCT",
+      "zone": "North Central",
+      "totalRegisteredVoters": 1570307,
+      "totalVotesCast": 478652,
+      "validVotes": 460321,
+      "rejectedVotes": 18331,
+      "uncastMargin": 1091655,
+      "turnoutPercentage": 30.48,
+      "results": {
+        "APC": {
+          "votes": 90902,
+          "percentage": 19.75
+        },
+        "PDP": {
+          "votes": 74194,
+          "percentage": 16.12
+        },
+        "LP": {
+          "votes": 281717,
+          "percentage": 61.2
+        },
+        "NNPP": {
+          "votes": 4517,
+          "percentage": 0.98
+        },
+        "OTHERS": {
+          "votes": 8991,
+          "percentage": 1.95
+        }
+      }
+    },
+    {
+      "state": "Ekiti",
+      "zone": "South West",
+      "totalRegisteredVoters": 987647,
+      "totalVotesCast": 314472,
+      "validVotes": 308149,
+      "rejectedVotes": 6323,
+      "uncastMargin": 673175,
+      "turnoutPercentage": 31.84,
+      "results": {
+        "APC": {
+          "votes": 201494,
+          "percentage": 65.39
+        },
+        "PDP": {
+          "votes": 89554,
+          "percentage": 29.06
+        },
+        "LP": {
+          "votes": 11397,
+          "percentage": 3.7
+        },
+        "NNPP": {
+          "votes": 264,
+          "percentage": 0.09
+        },
+        "OTHERS": {
+          "votes": 5440,
+          "percentage": 1.77
+        }
+      }
+    },
+    {
+      "state": "Lagos",
+      "zone": "South West",
+      "totalRegisteredVoters": 7060195,
+      "totalVotesCast": 1335729,
+      "validVotes": 1271451,
+      "rejectedVotes": 64278,
+      "uncastMargin": 5724466,
+      "turnoutPercentage": 18.92,
+      "results": {
+        "APC": {
+          "votes": 572606,
+          "percentage": 45.04
+        },
+        "PDP": {
+          "votes": 75750,
+          "percentage": 5.96
+        },
+        "LP": {
+          "votes": 582454,
+          "percentage": 45.81
+        },
+        "NNPP": {
+          "votes": 8442,
+          "percentage": 0.66
+        },
+        "OTHERS": {
+          "votes": 32199,
+          "percentage": 2.53
+        }
+      }
+    },
+    {
+      "state": "Ogun",
+      "zone": "South West",
+      "totalRegisteredVoters": 2688305,
+      "totalVotesCast": 612652,
+      "validVotes": 580296,
+      "rejectedVotes": 32356,
+      "uncastMargin": 2075653,
+      "turnoutPercentage": 22.79,
+      "results": {
+        "APC": {
+          "votes": 341554,
+          "percentage": 58.86
+        },
+        "PDP": {
+          "votes": 123831,
+          "percentage": 21.34
+        },
+        "LP": {
+          "votes": 85829,
+          "percentage": 14.79
+        },
+        "NNPP": {
+          "votes": 2200,
+          "percentage": 0.38
+        },
+        "OTHERS": {
+          "votes": 26882,
+          "percentage": 4.63
+        }
+      }
+    },
+    {
+      "state": "Ondo",
+      "zone": "South West",
+      "totalRegisteredVoters": 2053061,
+      "totalVotesCast": 571402,
+      "validVotes": 551008,
+      "rejectedVotes": 20394,
+      "uncastMargin": 1481659,
+      "turnoutPercentage": 27.83,
+      "results": {
+        "APC": {
+          "votes": 369924,
+          "percentage": 67.14
+        },
+        "PDP": {
+          "votes": 115463,
+          "percentage": 20.95
+        },
+        "LP": {
+          "votes": 47350,
+          "percentage": 8.59
+        },
+        "NNPP": {
+          "votes": 930,
+          "percentage": 0.17
+        },
+        "OTHERS": {
+          "votes": 17341,
+          "percentage": 3.15
+        }
+      }
+    },
+    {
+      "state": "Osun",
+      "zone": "South West",
+      "totalRegisteredVoters": 1954800,
+      "totalVotesCast": 756744,
+      "validVotes": 733803,
+      "rejectedVotes": 22941,
+      "uncastMargin": 1198056,
+      "turnoutPercentage": 38.71,
+      "results": {
+        "APC": {
+          "votes": 343945,
+          "percentage": 46.87
+        },
+        "PDP": {
+          "votes": 354366,
+          "percentage": 48.29
+        },
+        "LP": {
+          "votes": 23283,
+          "percentage": 3.17
+        },
+        "NNPP": {
+          "votes": 713,
+          "percentage": 0.1
+        },
+        "OTHERS": {
+          "votes": 11496,
+          "percentage": 1.57
+        }
+      }
+    },
+    {
+      "state": "Oyo",
+      "zone": "South West",
+      "totalRegisteredVoters": 3276675,
+      "totalVotesCast": 857956,
+      "validVotes": 817220,
+      "rejectedVotes": 40736,
+      "uncastMargin": 2418719,
+      "turnoutPercentage": 26.18,
+      "results": {
+        "APC": {
+          "votes": 449884,
+          "percentage": 55.05
+        },
+        "PDP": {
+          "votes": 182977,
+          "percentage": 22.39
+        },
+        "LP": {
+          "votes": 99110,
+          "percentage": 12.13
+        },
+        "NNPP": {
+          "votes": 4095,
+          "percentage": 0.5
+        },
+        "OTHERS": {
+          "votes": 81154,
+          "percentage": 9.93
+        }
+      }
+    },
+    {
+      "state": "Abia",
+      "zone": "South East",
+      "totalRegisteredVoters": 2120808,
+      "totalVotesCast": 379431,
+      "validVotes": 370037,
+      "rejectedVotes": 9394,
+      "uncastMargin": 1741377,
+      "turnoutPercentage": 17.89,
+      "results": {
+        "APC": {
+          "votes": 8914,
+          "percentage": 2.41
+        },
+        "PDP": {
+          "votes": 22676,
+          "percentage": 6.13
+        },
+        "LP": {
+          "votes": 327095,
+          "percentage": 88.4
+        },
+        "NNPP": {
+          "votes": 1239,
+          "percentage": 0.33
+        },
+        "OTHERS": {
+          "votes": 10113,
+          "percentage": 2.73
+        }
+      }
+    },
+    {
+      "state": "Anambra",
+      "zone": "South East",
+      "totalRegisteredVoters": 2656437,
+      "totalVotesCast": 624666,
+      "validVotes": 613861,
+      "rejectedVotes": 10805,
+      "uncastMargin": 2031771,
+      "turnoutPercentage": 23.52,
+      "results": {
+        "APC": {
+          "votes": 5111,
+          "percentage": 0.83
+        },
+        "PDP": {
+          "votes": 9036,
+          "percentage": 1.47
+        },
+        "LP": {
+          "votes": 584621,
+          "percentage": 95.24
+        },
+        "NNPP": {
+          "votes": 1967,
+          "percentage": 0.32
+        },
+        "OTHERS": {
+          "votes": 13126,
+          "percentage": 2.14
+        }
+      }
+    },
+    {
+      "state": "Ebonyi",
+      "zone": "South East",
+      "totalRegisteredVoters": 1597646,
+      "totalVotesCast": 337987,
+      "validVotes": 325351,
+      "rejectedVotes": 12636,
+      "uncastMargin": 1259659,
+      "turnoutPercentage": 21.16,
+      "results": {
+        "APC": {
+          "votes": 42402,
+          "percentage": 13.03
+        },
+        "PDP": {
+          "votes": 13503,
+          "percentage": 4.15
+        },
+        "LP": {
+          "votes": 259738,
+          "percentage": 79.83
+        },
+        "NNPP": {
+          "votes": 1661,
+          "percentage": 0.51
+        },
+        "OTHERS": {
+          "votes": 8047,
+          "percentage": 2.47
+        }
+      }
+    },
+    {
+      "state": "Enugu",
+      "zone": "South East",
+      "totalRegisteredVoters": 2112793,
+      "totalVotesCast": 468891,
+      "validVotes": 456424,
+      "rejectedVotes": 12467,
+      "uncastMargin": 1643902,
+      "turnoutPercentage": 22.19,
+      "results": {
+        "APC": {
+          "votes": 4772,
+          "percentage": 1.05
+        },
+        "PDP": {
+          "votes": 15749,
+          "percentage": 3.45
+        },
+        "LP": {
+          "votes": 428640,
+          "percentage": 93.91
+        },
+        "NNPP": {
+          "votes": 1808,
+          "percentage": 0.4
+        },
+        "OTHERS": {
+          "votes": 5455,
+          "percentage": 1.2
+        }
+      }
+    },
+    {
+      "state": "Imo",
+      "zone": "South East",
+      "totalRegisteredVoters": 2419922,
+      "totalVotesCast": 480215,
+      "validVotes": 467445,
+      "rejectedVotes": 12770,
+      "uncastMargin": 1939707,
+      "turnoutPercentage": 19.84,
+      "results": {
+        "APC": {
+          "votes": 66406,
+          "percentage": 14.21
+        },
+        "PDP": {
+          "votes": 30234,
+          "percentage": 6.47
+        },
+        "LP": {
+          "votes": 360495,
+          "percentage": 77.12
+        },
+        "NNPP": {
+          "votes": 1552,
+          "percentage": 0.33
+        },
+        "OTHERS": {
+          "votes": 8758,
+          "percentage": 1.87
+        }
+      }
+    },
+    {
+      "state": "Akwa Ibom",
+      "zone": "South South",
+      "totalRegisteredVoters": 2357418,
+      "totalVotesCast": 590458,
+      "validVotes": 555089,
+      "rejectedVotes": 35369,
+      "uncastMargin": 1766960,
+      "turnoutPercentage": 25.05,
+      "results": {
+        "APC": {
+          "votes": 160620,
+          "percentage": 28.94
+        },
+        "PDP": {
+          "votes": 214012,
+          "percentage": 38.55
+        },
+        "LP": {
+          "votes": 132683,
+          "percentage": 23.9
+        },
+        "NNPP": {
+          "votes": 7796,
+          "percentage": 1.4
+        },
+        "OTHERS": {
+          "votes": 39978,
+          "percentage": 7.2
+        }
+      }
+    },
+    {
+      "state": "Bayelsa",
+      "zone": "South South",
+      "totalRegisteredVoters": 1056862,
+      "totalVotesCast": 173521,
+      "validVotes": 165325,
+      "rejectedVotes": 8196,
+      "uncastMargin": 883341,
+      "turnoutPercentage": 16.42,
+      "results": {
+        "APC": {
+          "votes": 42572,
+          "percentage": 25.75
+        },
+        "PDP": {
+          "votes": 68818,
+          "percentage": 41.63
+        },
+        "LP": {
+          "votes": 49975,
+          "percentage": 30.23
+        },
+        "NNPP": {
+          "votes": 540,
+          "percentage": 0.33
+        },
+        "OTHERS": {
+          "votes": 3420,
+          "percentage": 2.07
+        }
+      }
+    },
+    {
+      "state": "Cross River",
+      "zone": "South South",
+      "totalRegisteredVoters": 1766466,
+      "totalVotesCast": 441576,
+      "validVotes": 416959,
+      "rejectedVotes": 24617,
+      "uncastMargin": 1324890,
+      "turnoutPercentage": 25,
+      "results": {
+        "APC": {
+          "votes": 130520,
+          "percentage": 31.3
+        },
+        "PDP": {
+          "votes": 95425,
+          "percentage": 22.89
+        },
+        "LP": {
+          "votes": 179917,
+          "percentage": 43.15
+        },
+        "NNPP": {
+          "votes": 1644,
+          "percentage": 0.39
+        },
+        "OTHERS": {
+          "votes": 9453,
+          "percentage": 2.27
+        }
+      }
+    },
+    {
+      "state": "Delta",
+      "zone": "South South",
+      "totalRegisteredVoters": 3221697,
+      "totalVotesCast": 654650,
+      "validVotes": 615341,
+      "rejectedVotes": 39309,
+      "uncastMargin": 2567047,
+      "turnoutPercentage": 20.32,
+      "results": {
+        "APC": {
+          "votes": 90183,
+          "percentage": 14.66
+        },
+        "PDP": {
+          "votes": 161600,
+          "percentage": 26.26
+        },
+        "LP": {
+          "votes": 341866,
+          "percentage": 55.56
+        },
+        "NNPP": {
+          "votes": 3122,
+          "percentage": 0.51
+        },
+        "OTHERS": {
+          "votes": 18570,
+          "percentage": 3.02
+        }
+      }
+    },
+    {
+      "state": "Edo",
+      "zone": "South South",
+      "totalRegisteredVoters": 2501081,
+      "totalVotesCast": 600395,
+      "validVotes": 581266,
+      "rejectedVotes": 19129,
+      "uncastMargin": 1900686,
+      "turnoutPercentage": 24.01,
+      "results": {
+        "APC": {
+          "votes": 144471,
+          "percentage": 24.85
+        },
+        "PDP": {
+          "votes": 89585,
+          "percentage": 15.41
+        },
+        "LP": {
+          "votes": 331163,
+          "percentage": 56.97
+        },
+        "NNPP": {
+          "votes": 2743,
+          "percentage": 0.47
+        },
+        "OTHERS": {
+          "votes": 13304,
+          "percentage": 2.29
+        }
+      }
+    },
+    {
+      "state": "Rivers",
+      "zone": "South South",
+      "totalRegisteredVoters": 3537190,
+      "totalVotesCast": 553005,
+      "validVotes": 523651,
+      "rejectedVotes": 29354,
+      "uncastMargin": 2984185,
+      "turnoutPercentage": 15.63,
+      "results": {
+        "APC": {
+          "votes": 231591,
+          "percentage": 44.23
+        },
+        "PDP": {
+          "votes": 88468,
+          "percentage": 16.89
+        },
+        "LP": {
+          "votes": 175071,
+          "percentage": 33.43
+        },
+        "NNPP": {
+          "votes": 1322,
+          "percentage": 0.25
+        },
+        "OTHERS": {
+          "votes": 27199,
+          "percentage": 5.19
+        }
+      }
+    }
+  ]
+}
