@@ -1,16 +1,14 @@
 import { NextResponse } from "next/server";
-import { readFile, writeFile } from "fs/promises";
-import path from "path";
 import { isAdminAuthenticated, isAdminConfigured } from "@/lib/adminAuth";
+import { readRepoJsonFile, writeRepoJsonFile } from "@/lib/repoDataStore";
 import type { Election2027Data, Pending2027Store, Poll2027Record } from "@/types/election";
 
-const PENDING_PATH = path.join(process.cwd(), "data", "pending2027.json");
-const ELECTION_2027_PATH = path.join(process.cwd(), "data", "election2027Data.json");
+const PENDING_REL = "data/pending2027.json";
+const ELECTION_2027_REL = "data/election2027Data.json";
 
 async function readPending(): Promise<Pending2027Store> {
   try {
-    const raw = await readFile(PENDING_PATH, "utf-8");
-    const parsed = JSON.parse(raw) as Pending2027Store;
+    const parsed = await readRepoJsonFile<Pending2027Store>(PENDING_REL);
     return {
       lastCheckedAt: parsed.lastCheckedAt ?? null,
       items: Array.isArray(parsed.items) ? parsed.items : [],
@@ -71,13 +69,12 @@ export async function POST(req: Request) {
         items: store.items.filter((i) => i.id !== item.id),
         dismissedUrls: Array.from(new Set([...store.dismissedUrls, item.sourceUrl])),
       };
-      await writeFile(PENDING_PATH, JSON.stringify(nextStore, null, 2) + "\n", "utf-8");
+      await writeRepoJsonFile(PENDING_REL, nextStore, `chore(admin): dismiss pending item "${item.title.slice(0, 60)}"`);
       return NextResponse.json({ pending: nextStore }, { headers: { "Cache-Control": "no-store" } });
     }
 
     if (body.action === "approve") {
-      const raw2027 = await readFile(ELECTION_2027_PATH, "utf-8");
-      const electionData = JSON.parse(raw2027) as Election2027Data;
+      const electionData = await readRepoJsonFile<Election2027Data>(ELECTION_2027_REL);
 
       const today = new Date().toISOString().slice(0, 10);
       const p = body.poll;
@@ -107,8 +104,17 @@ export async function POST(req: Request) {
         dismissedUrls: Array.from(new Set([...store.dismissedUrls, item.sourceUrl])),
       };
 
-      await writeFile(ELECTION_2027_PATH, JSON.stringify(nextElection, null, 2) + "\n", "utf-8");
-      await writeFile(PENDING_PATH, JSON.stringify(nextStore, null, 2) + "\n", "utf-8");
+      // Sequential writes so GitHub Contents API commits never conflict on branch head
+      await writeRepoJsonFile(
+        ELECTION_2027_REL,
+        nextElection,
+        `feat(data): approve and publish 2027 poll "${newPoll.pollsterName}"`,
+      );
+      await writeRepoJsonFile(
+        PENDING_REL,
+        nextStore,
+        `chore(admin): remove approved item "${newPoll.pollsterName}" from pending queue`,
+      );
 
       return NextResponse.json(
         { pending: nextStore, election2027: nextElection },
@@ -118,6 +124,9 @@ export async function POST(req: Request) {
 
     return NextResponse.json({ error: "Unsupported action." }, { status: 400 });
   } catch (err) {
-    return NextResponse.json({ error: "Failed to process pending update", detail: String(err) }, { status: 500 });
+    return NextResponse.json(
+      { error: err instanceof Error ? err.message : "Failed to process pending update" },
+      { status: 500 },
+    );
   }
 }
