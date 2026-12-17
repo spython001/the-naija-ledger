@@ -19,7 +19,9 @@
       "shortLabel": "Tinubu / Shettima",
       "color": "#1f5fbf",
       "tint": "#e7eefa",
-      "baseline2023CombinedKeys": ["APC"]
+      "baseline2023CombinedKeys": [
+        "APC"
+      ]
     },
     {
       "id": "NDC",
@@ -30,7 +32,10 @@
       "shortLabel": "Obi / Kwankwaso",
       "color": "#17944a",
       "tint": "#e4f4ea",
-      "baseline2023CombinedKeys": ["LP", "NNPP"]
+      "baseline2023CombinedKeys": [
+        "LP",
+        "NNPP"
+      ]
     },
     {
       "id": "ADC",
@@ -41,7 +46,9 @@
       "shortLabel": "Atiku / Amaechi",
       "color": "#7a3fb8",
       "tint": "#f1e9f9",
-      "baseline2023CombinedKeys": ["PDP"]
+      "baseline2023CombinedKeys": [
+        "PDP"
+      ]
     },
     {
       "id": "PDP",
@@ -61,10 +68,32 @@
       "shortLabel": "Others",
       "color": "#8a8173",
       "tint": "#f2efe9",
-      "baseline2023CombinedKeys": ["OTHERS"]
+      "baseline2023CombinedKeys": [
+        "OTHERS"
+      ]
     }
   ],
   "polls": [
+    {
+      "id": "p27-1797508907719",
+      "pollsterName": "Punch Newspapers",
+      "publishDate": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "fieldDates": "2026-12-17",
+      "sampleSize": 1500,
+      "methodology": "Survey (verified)",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE11aVRmTjVIWG9NMExqX25vUVJmTElZaHJHOXFZTTV6LV9mT2hNZVdGQUdudldMelhjX3B5cG42ZGJNUEtsQ0M5ZXNKNVdwSndzZzBKWEhCd254U2NpN3hGQTRfTjdjSGVGS24zUUpyWnFqZw?oc=5",
+      "status": "Verified",
+      "undecidedPercentage": 0,
+      "headline": "2027: N’West, S’West top voter register with 43% - Punch Newspapers",
+      "predictions": {
+        "APC": 0,
+        "NDC": 0,
+        "ADC": 0,
+        "PDP": 0,
+        "OTHERS": 0
+      }
+    },
     {
       "id": "sbm-vst-wave3-2026",
       "pollsterName": "SBM Intelligence (Wave 3 VST)",
@@ -96,7 +125,7 @@
       "fieldDates": "Closed Sep 8, 2026",
       "sampleSize": 1103,
       "methodology": "Mixed mode (12 states + FCT, unweighted)",
-      "marginOfError": 3.0,
+      "marginOfError": 3,
       "sourceUrl": "https://www.sbmintel.com/wp-content/uploads/2026/09/202609_VST-Wave-2.pdf",
       "status": "Verified",
       "undecidedPercentage": 32.3,
@@ -121,14 +150,14 @@
       "marginOfError": 3.4,
       "sourceUrl": "https://www.sbmintel.com/wp-content/uploads/2026/06/202606_VST-W1.pdf",
       "status": "Verified",
-      "undecidedPercentage": 11.0,
+      "undecidedPercentage": 11,
       "headline": "Unweighted Wave 1 VST ('How Nigeria May Vote'): NDC 57.4%, APC 11.3%, ADC 10.3% (11.0% undecided).",
       "predictions": {
         "APC": 11.3,
         "NDC": 57.4,
         "ADC": 10.3,
         "PDP": 0,
-        "OTHERS": 10.0
+        "OTHERS": 10
       }
     }
   ]
