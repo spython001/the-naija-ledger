@@ -15,19 +15,6 @@
       "suggestedSampleSize": null
     },
     {
-      "id": "pend-390d86e3e0",
-      "kind": "inec_update",
-      "title": "Uwakwe: What Nigerians Are Asking INEC For Is An Independent Technical Audit - Arise News",
-      "pollsterOrSource": "Arise News",
-      "publishDate": "2026-12-17",
-      "dateAdded": "2026-12-17",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDZ0SG5USWlfSTlyWE1ieDBWZnpRT003VlJBbnREQzR0eDRnbHB3MDFnSi1BcDlCbXVvWFB4UEhKUWFOaXNUMG9YR2wwbjhJa3F6azdXM2lzYzg3WWlmOUJmV05hVVA3VzA5YncxcVc3MjFYSm5pMTVGVzZodW9sMHB2b0FGTkUtX2R0d0VaWWJZdXEtZmR3SEFqdzY5QQ?oc=5",
-      "summary": "Uwakwe: What Nigerians Are Asking INEC For Is An Independent Technical Audit &nbsp;&nbsp; Arise News",
-      "status": "Needs Review",
-      "discoveredVia": "RSS",
-      "suggestedSampleSize": null
-    },
-    {
       "id": "pend-3ce327a478",
       "kind": "poll",
       "title": "2027: Voter Turnout Will Not Exceed 40% — NDC Spokesperson - LEADERSHIP Newspapers",
@@ -197,5 +184,7 @@
       "suggestedSampleSize": null
     }
   ],
-  "dismissedUrls": []
+  "dismissedUrls": [
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDZ0SG5USWlfSTlyWE1ieDBWZnpRT003VlJBbnREQzR0eDRnbHB3MDFnSi1BcDlCbXVvWFB4UEhKUWFOaXNUMG9YR2wwbjhJa3F6azdXM2lzYzg3WWlmOUJmV05hVVA3VzA5YncxcVc3MjFYSm5pMTVGVzZodW9sMHB2b0FGTkUtX2R0d0VaWWJZdXEtZmR3SEFqdzY5QQ?oc=5"
+  ]
 }
