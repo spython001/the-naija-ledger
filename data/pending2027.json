@@ -2,19 +2,6 @@
   "lastCheckedAt": "2026-12-17T10:52:46.796Z",
   "items": [
     {
-      "id": "pend-2d8bf401cb",
-      "kind": "inec_update",
-      "title": "2027: N’West, S’West top voter register with 43% - Punch Newspapers",
-      "pollsterOrSource": "Punch Newspapers",
-      "publishDate": "2026-12-17",
-      "dateAdded": "2026-12-17",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE11aVRmTjVIWG9NMExqX25vUVJmTElZaHJHOXFZTTV6LV9mT2hNZVdGQUdudldMelhjX3B5cG42ZGJNUEtsQ0M5ZXNKNVdwSndzZzBKWEhCd254U2NpN3hGQTRfTjdjSGVGS24zUUpyWnFqZw?oc=5",
-      "summary": "2027: N’West, S’West top voter register with 43% &nbsp;&nbsp; Punch Newspapers",
-      "status": "Needs Review",
-      "discoveredVia": "RSS",
-      "suggestedSampleSize": null
-    },
-    {
       "id": "pend-3ce327a478",
       "kind": "poll",
       "title": "2027: Voter Turnout Will Not Exceed 40% — NDC Spokesperson - LEADERSHIP Newspapers",
@@ -185,6 +172,7 @@
     }
   ],
   "dismissedUrls": [
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDZ0SG5USWlfSTlyWE1ieDBWZnpRT003VlJBbnREQzR0eDRnbHB3MDFnSi1BcDlCbXVvWFB4UEhKUWFOaXNUMG9YR2wwbjhJa3F6azdXM2lzYzg3WWlmOUJmV05hVVA3VzA5YncxcVc3MjFYSm5pMTVGVzZodW9sMHB2b0FGTkUtX2R0d0VaWWJZdXEtZmR3SEFqdzY5QQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDZ0SG5USWlfSTlyWE1ieDBWZnpRT003VlJBbnREQzR0eDRnbHB3MDFnSi1BcDlCbXVvWFB4UEhKUWFOaXNUMG9YR2wwbjhJa3F6azdXM2lzYzg3WWlmOUJmV05hVVA3VzA5YncxcVc3MjFYSm5pMTVGVzZodW9sMHB2b0FGTkUtX2R0d0VaWWJZdXEtZmR3SEFqdzY5QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMickFVX3lxTE11aVRmTjVIWG9NMExqX25vUVJmTElZaHJHOXFZTTV6LV9mT2hNZVdGQUdudldMelhjX3B5cG42ZGJNUEtsQ0M5ZXNKNVdwSndzZzBKWEhCd254U2NpN3hGQTRfTjdjSGVGS24zUUpyWnFqZw?oc=5"
   ]
 }
