@@ -1,6 +1,19 @@
 {
-  "lastCheckedAt": "2026-12-18T13:43:39.249Z",
+  "lastCheckedAt": "2026-12-19T13:02:10.232Z",
   "items": [
+    {
+      "id": "pend-d195629ba6",
+      "kind": "poll",
+      "title": "Tinubu Leads 2027 Nigeria Poll Amid Living Cost Strain - https://streamlinefeed.co.ke/",
+      "pollsterOrSource": "https://streamlinefeed.co.ke/",
+      "publishDate": "2026-12-18",
+      "dateAdded": "2026-12-19",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1dheWh1N21TN0xVNFUtSi1MRlNWaVRuNzYwMEdweE9McDNhaHduNXRHYTEwd0JPZHp0MTQzMnliZ2EzWWZSc3JCdlVtTmxZLTVaQVRyalVPdzB1SzNkWnpSNnZ5S1lnNnh4V0VQTThOdy1LRFM4TURlVDl3VkJKd2VtRk1INXppYXg5U2xQNGp6UQ?oc=5",
+      "summary": "Tinubu Leads 2027 Nigeria Poll Amid Living Cost Strain &nbsp;&nbsp; https://streamlinefeed.co.ke/",
+      "status": "Needs Review",
+      "discoveredVia": "RSS",
+      "suggestedSampleSize": null
+    },
     {
       "id": "pend-9510587ddd",
       "kind": "poll",
@@ -179,19 +192,6 @@
       "dateAdded": "2026-12-18",
       "sourceUrl": "https://www.channelstv.com/2026/12/18/2027-elections-inec-explains-e-ec8a-use-says-it-is-verification-mechanism/",
       "summary": "INEC said the electronic form was designed to ensure that results recorded at polling units correspond with the figures transmitted to the commission's Result Viewing Portal (IReV). The post 2027 Elections: INEC Explains e-EC8A Use, Says It Is Verification Mechanism appeared firs",
-      "status": "Needs Review",
-      "discoveredVia": "RSS",
-      "suggestedSampleSize": null
-    },
-    {
-      "id": "pend-433e18ae6f",
-      "kind": "inec_update",
-      "title": "No Plan To Redeploy INEC ICT Director Ahead Of 2027 Elections – Amupitan",
-      "pollsterOrSource": "Channels TV",
-      "publishDate": "2026-12-18",
-      "dateAdded": "2026-12-18",
-      "sourceUrl": "https://www.channelstv.com/2026/12/18/no-plan-to-redeploy-inec-ict-director-ahead-of-2027-elections-amupitan/",
-      "summary": "The INEC chairman said he was unaware of any such move, adding that he saw the report in the news and shared it with Bayode, who also laughed at the claim. The post No Plan To Redeploy INEC ICT Director Ahead Of 2027 Elections – Amupitan appeared first on Channels Television .",
       "status": "Needs Review",
       "discoveredVia": "RSS",
       "suggestedSampleSize": null
