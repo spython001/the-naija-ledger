@@ -1,6 +1,19 @@
 {
-  "lastCheckedAt": "2026-12-25T14:37:44.079Z",
+  "lastCheckedAt": "2026-12-26T14:01:56.745Z",
   "items": [
+    {
+      "id": "pend-6745ec85ac",
+      "kind": "inec_update",
+      "title": "INEC Takes PVC Collection Closer to Voters Ahead of 2027 Elections - THISDAYLIVE",
+      "pollsterOrSource": "THISDAYLIVE",
+      "publishDate": "2026-12-26",
+      "dateAdded": "2026-12-26",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSjVCaFZTOHNUOFVUbkl1ajczdUZkQWk2Vk1Sem5xUm1oelR2Q0g5bUQwb3JNR3ktazBKREVvUUUyZm10aHZ5dUNvYVdRMjhqaHpEWl9IckxFXzc4MzNTVEhLazF2UFFZNFRpVVVLNDZNSl9TZDc3Q0MyblRzZU9UU0NEekhiQ2xvX0x2VGJrRlV2YnVtYnpPSkhXdHFkeW5LQUtDWk1MUUtOZw?oc=5",
+      "summary": "INEC Takes PVC Collection Closer to Voters Ahead of 2027 Elections &nbsp;&nbsp; THISDAYLIVE",
+      "status": "Needs Review",
+      "discoveredVia": "RSS",
+      "suggestedSampleSize": null
+    },
     {
       "id": "pend-275d5a0c77",
       "kind": "inec_update",
@@ -179,19 +192,6 @@
       "dateAdded": "2026-12-24",
       "sourceUrl": "https://www.premiumtimesng.com/news/top-news/934550-jonathan-threatens-duke-over-2015-election-comment.html",
       "summary": "Donald Duke, the presidential candidate of the Peoples Redemption Party, claimed that Jonathan’s administration allegedly planned to disrupt the final collation of the 2015 presidential election results after realising it was losing the poll The post Jonathan threatens Duke over ",
-      "status": "Needs Review",
-      "discoveredVia": "RSS",
-      "suggestedSampleSize": null
-    },
-    {
-      "id": "pend-dced34b6f3",
-      "kind": "poll",
-      "title": "2027: What INEC must put in place for a free, fair and credible Poll, by Wahab Kunle Shittu",
-      "pollsterOrSource": "Premium Times",
-      "publishDate": "2026-12-24",
-      "dateAdded": "2026-12-24",
-      "sourceUrl": "https://www.premiumtimesng.com/opinion/934522-2027-what-inec-must-put-in-place-for-a-free-fair-and-credible-poll-by-wahab-kunle-shittu.html",
-      "summary": "INEC should publish a simple compliance statement listing every statutory deadline, the date each was met and, where one was missed, why, and on what legal basis it acted instead. The post 2027: What INEC must put in place for a free, fair and credible Poll, by Wahab Kunle Shittu",
       "status": "Needs Review",
       "discoveredVia": "RSS",
       "suggestedSampleSize": null
